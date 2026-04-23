@@ -1,0 +1,90 @@
+[
+  {
+    "customer_id": "1",
+    "first_name": "Arbaz",
+    "last_name": "Khan",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "Bangalore",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "2",
+    "first_name": "Ak",
+    "last_name": "xyz",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "hyd",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "3",
+    "first_name": "sharukh",
+    "last_name": "Khan",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "xyz",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "4",
+    "first_name": "Aks",
+    "last_name": "xyz",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "hyddd",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "5",
+    "first_name": "sam",
+    "last_name": "Khan",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "Bangalore",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "6",
+    "first_name": "Azam",
+    "last_name": "xyz",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "hyd",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "7",
+    "first_name": "sameer",
+    "last_name": "Khan",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "Bangalore",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "8",
+    "first_name": "umer",
+    "last_name": "xyz",
+    "email": "arbaz@gmail.com",
+    "phone": "9999999999",
+    "address": "hyd",
+    "date_of_birth": "2000-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2024-01-01T10:00:00"
+  }
+]
